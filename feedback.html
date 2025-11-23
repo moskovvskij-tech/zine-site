@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Обратная связь — Самиздат</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page page-light">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Самиздат</a>
+
+      <nav class="nav">
+        <a href="index.html#about-samizdat" class="nav-link">Самиздат</a>
+        <a href="index.html#about-zines" class="nav-link">Зины</a>
+        <a href="index.html#print-zine" class="nav-link">Напечатать зин</a>
+        <a href="feedback.html" class="nav-link nav-link-accent">Обратная связь</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Блок 1: форма обратной связи -->
+    <section class="section section-feedback">
+      <div class="container narrow">
+        <h1 class="section-title">Оставить обратную связь</h1>
+        <p class="lead-center">
+          Мы будем рады вашим отзывам, вопросам и предложениям.
+          Заполните короткую форму, и мы обязательно ответим.
+        </p>
+
+        <form class="feedback-form" onsubmit="event.preventDefault(); alert('Спасибо! Это учебная форма — сообщение технически никуда не отправляется.');">
+          <label class="form-field">
+            <span>Имя <span class="muted">(необязательно)</span></span>
+            <input type="text" name="name" placeholder="Например, Анна" />
+          </label>
+
+          <label class="form-field">
+            <span>Сообщение</span>
+            <textarea name="message" rows="5" required placeholder="Ваш вопрос, идея или отзыв"></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-outline-dark">
+            Отправить
+          </button>
+
+          <p class="form-note">
+            * Форма демонстрационная: сообщения не отправляются на сервер.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Блок 2: Написать нам напрямую -->
+    <section class="section section-contact-direct">
+      <div class="container contact-direct-grid">
+        <div class="contact-direct-text">
+          <h2 class="section-title">Написать нам</h2>
+          <p>
+            Если вы хотите обсудить свой зин, печать или сотрудничество —
+            напишите нам напрямую в Telegram.
+          </p>
+          <p class="contact-direct-label">Написать нам</p>
+
+          <a
+            href="https://t.me/code_advantage"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-dark"
+          >
+            Открыть чат в Telegram
+          </a>
+        </div>
+
+        <aside class="qr-card qr-card-minimal">
+          <div class="qr-image-wrap">
+            <img
+              src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data=https%3A%2F%2Ft.me%2Fcode_advantage"
+              alt="QR-код для перехода в Telegram-чат @code_advantage"
+            />
+          </div>
+          <p class="qr-text-small">
+            Отсканируйте QR-код, чтобы быстро перейти к диалогу.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Блок 3: Презентация -->
+    <section class="section section-presentation">
+      <div class="container narrow">
+        <h2 class="section-title">Презентация нашего издательства</h2>
+        <p class="lead-center">
+          Здесь вы можете посмотреть нашу презентацию: кто мы, как работаем
+          и какие проекты выпускаем.
+        </p>
+
+        <div class="presentation-card">
+          <img src="img/spread-5.jpg" alt="Коллаж разворотов изданий" class="presentation-image" />
+
+          <a
+            href="https://disk.yandex.ru/d/c97hgu8zfiq0Zw"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-outline-dark"
+          >
+            Смотреть презентацию
+          </a>
+
+          <p class="small-note">
+            Если ссылка не открывается, скопируйте её и вставьте в браузер:
+            <span class="mono">https://disk.yandex.ru/d/c97hgu8zfiq0Zw</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-text">© 2025. Самиздат / учебный проект.</span>
+      <a href="index.html" class="footer-link">На главную</a>
+    </div>
+  </footer>
+</body>
+</html>
